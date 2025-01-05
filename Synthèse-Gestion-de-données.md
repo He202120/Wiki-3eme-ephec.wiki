@@ -51,11 +51,19 @@
 
 ---
 
-## Couches d’un système applicatif
+## 3 différentes couche dans tout système applicatif
 
-1. **Données**  
+1. **Données** 
+   * Schéma entité-asso
+   * Schéma relationnel
 2. **Applicatives**  
-3. **Interfaçage**  
+   * Diagramme de Use-case
+   * Diagramme d'Activité
+   * Diagramme de Classe
+   * Diagramme de Séquence
+3. **Interfaçage** 
+   * De mock-up
+
 
 ---
 
