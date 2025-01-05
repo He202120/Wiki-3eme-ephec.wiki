@@ -13,7 +13,7 @@
 
 ---
 
-## Relations relationnelles
+## Relations dans un model relationnelles
 
 1. **Unaire**  
    - Relation concernant une seule table.  
