@@ -348,3 +348,9 @@ Intégré avec des outils comme **Jenkins**, **Maven**, **GitHub Actions** pour 
 Utilisé pour tester des services et des applications dans des environnements isolés et reproductibles.
 
 ### Liens entre eux ?
+
+# Roadmap devops 
+
+![image](https://github.com/user-attachments/assets/ac4ef417-3636-46d0-951a-38e0ff4e22ce)
+
+
